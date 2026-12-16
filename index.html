@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VNScreenerMobile — Công Cụ Phân Tích Kỹ Thuật Chứng Khoán Việt Nam</title>
+  <meta name="description" content="Ứng dụng lọc cổ phiếu, biểu đồ kỹ thuật, phân tích dòng tiền và quản lý danh mục mô phỏng dành cho thị trường chứng khoán Việt Nam." />
+  <style>
+    :root {
+      --bg: #101827;
+      --card: #1c293b;
+      --border: rgba(148, 163, 184, 0.2);
+      --primary: #3b82f6;
+      --green: #16a36a;
+      --pink: #e45b83;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 32px 16px 48px;
+    }
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+    .hero {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px 24px;
+      text-align: center;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(59, 130, 246, 0.16);
+      color: #60a5fa;
+      border: 1px solid rgba(59, 130, 246, 0.35);
+      border-radius: 999px;
+      padding: 4px 12px;
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+    h1 { font-size: 28px; margin-bottom: 10px; }
+    .sub { color: var(--muted); font-size: 15px; max-width: 560px; margin: 0 auto 20px; }
+    .btn-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+    .btn {
+      display: inline-block;
+      padding: 12px 20px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 14px;
+      text-decoration: none;
+    }
+    .btn-primary { background: var(--primary); color: #fff; }
+    .btn-outline { background: transparent; color: var(--text); border: 1px solid var(--border); }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px;
+    }
+    h2 { font-size: 18px; margin-bottom: 12px; }
+    ul { padding-left: 20px; color: var(--muted); }
+    li { margin-bottom: 6px; }
+    .disclaimer {
+      font-size: 13px;
+      color: var(--muted);
+      border-left: 3px solid var(--pink);
+      padding-left: 14px;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      margin-top: 8px;
+    }
+    footer a { color: #60a5fa; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="hero">
+      <div class="badge">ANDROID APP · com.sol.vnscreenermobile</div>
+      <h1>VNScreenerMobile</h1>
+      <p class="sub">
+        Công cụ phân tích kỹ thuật, lọc cổ phiếu, theo dõi dòng tiền và quản lý danh mục mô phỏng dành cho thị trường chứng khoán Việt Nam (HOSE / HNX).
+      </p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.sol.vnscreenermobile" target="_blank" rel="noopener">
+          Tải trên Google Play
+        </a>
+        <a class="btn btn-outline" href="./privacy.html">
+          Chính sách quyền riêng tư
+        </a>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Tính năng nổi bật</h2>
+      <ul>
+        <li>Bộ lọc kỹ thuật đa chiều: SEPA, VCP, Wyckoff (LPS / Spring / SOS), RS Rating &amp; Dải Băng Xu Hướng (TrendBand).</li>
+        <li>Biểu đồ nến chuyên sâu: khung 1D / 1W, EMA20, MA50, MA200, RSI(14) và đường xu hướng tự động (Auto Trendlines).</li>
+        <li>Theo dõi Dòng Tiền, Heatmap, RRG, Xoay vòng nhóm ngành &amp; Cảnh báo kỹ thuật Watchlist.</li>
+        <li>Danh mục mô phỏng (Paper Trading), Nhật ký giao dịch, Sức khỏe danh mục &amp; Lịch sự kiện thị trường VN.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Miễn trừ trách nhiệm (Disclaimer)</h2>
+      <p class="disclaimer">
+        VNScreenerMobile là công cụ tổng hợp dữ liệu và chỉ báo phân tích kỹ thuật phục vụ mục đích tham khảo, nghiên cứu và giáo dục. Ứng dụng không cung cấp dịch vụ tư vấn đầu tư, không khuyến nghị mua hoặc bán bất kỳ mã chứng khoán nào.
+      </p>
+    </section>
+
+    <footer>
+      Liên hệ hỗ trợ: <a href="mailto:hungchungnina@gmail.com">hungchungnina@gmail.com</a> ·
+      <a href="./privacy.html">Privacy Policy</a> ·
+      <a href="./app-ads.txt">app-ads.txt</a>
+    </footer>
+  </main>
+</body>
+</html>
